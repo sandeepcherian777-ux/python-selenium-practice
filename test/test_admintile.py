@@ -2,6 +2,7 @@ from select import select
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.select import Select
 
+from Constant import constants
 from pages.Loginpage import Loginpage
 from pages.admintile import admintile, Admintile
 from utility.Excelutility import Excelutility
@@ -30,7 +31,7 @@ class Testtile:
         excelutility = Excelutility()
         usernamevalue = excelutility.readUserData(2, 1)
         passwordvalue = excelutility.readUserData(2, 2)
-        self.driver.get("https://groceryapp.uniqassosiates.com/admin/login")
+        self.driver.get(constants.url)
         loginpage = Loginpage(self.driver)
         loginpage.enter_username(usernamevalue)
         loginpage.enter_password(passwordvalue)
@@ -61,7 +62,7 @@ class Testtile:
         excelutility = Excelutility()
         usernamevalue = excelutility.readUserData(2, 1)
         passwordvalue = excelutility.readUserData(2, 2)
-        self.driver.get("https://groceryapp.uniqassosiates.com/admin/login")
+        self.driver.get(constants.url)
         loginpage = Loginpage(self.driver)
         loginpage.enter_username(usernamevalue)
         loginpage.enter_password(passwordvalue)

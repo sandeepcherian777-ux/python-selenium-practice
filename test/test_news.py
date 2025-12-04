@@ -1,6 +1,7 @@
 import pytest
 from selenium.webdriver.common.by import By
 
+from Constant import constants
 from pages.Loginpage import Loginpage
 from pages.admintile import Admintile
 from pages.news import News
@@ -14,7 +15,7 @@ class Testmanagenews:
         excelutility = Excelutility()
         usernamevalue = excelutility.readUserData(2, 1)
         passwordvalue = excelutility.readUserData(2, 2)
-        self.driver.get("https://groceryapp.uniqassosiates.com/admin/login")
+        self.driver.get(constants.url)
         loginpage = Loginpage(self.driver)
         loginpage.enter_username(usernamevalue)
         loginpage.enter_password(passwordvalue)
@@ -39,7 +40,7 @@ class Testmanagenews:
         excelutility = Excelutility()
         usernamevalue = excelutility.readUserData(2, 1)
         passwordvalue = excelutility.readUserData(2, 2)
-        self.driver.get("https://groceryapp.uniqassosiates.com/admin/login")
+        self.driver.get(constants.url)
         loginpage = Loginpage(self.driver)
         loginpage.enter_username(usernamevalue)
         loginpage.enter_password(passwordvalue)
@@ -63,7 +64,7 @@ class Testmanagenews:
         excelutility = Excelutility()
         usernamevalue = excelutility.readUserData(2, 1)
         passwordvalue = excelutility.readUserData(2, 2)
-        self.driver.get("https://groceryapp.uniqassosiates.com/admin/login")
+        self.driver.get(constants.url)
         loginpage = Loginpage(self.driver)
         loginpage.enter_username(usernamevalue)
         loginpage.enter_password(passwordvalue)
